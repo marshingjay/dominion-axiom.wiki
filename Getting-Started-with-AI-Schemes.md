@@ -1,0 +1,6 @@
+The 'meat' of this platform is of course the ability to develop AI to play Dominion. In the context of this simulator, 'AI' is a collection of functions that broadly define all the decisions a player could make during the course of the game. I oftentimes refer to the collection of these functions as 'AI schemes'. Each AI scheme is defined within its own python file within the `axiom/ai_plugins` directory, and is a subclass of the superclass `AI` defined in `dominion_ai.py`. The `AI` superclass defines every decision point function (and works as an AI scheme on its own), so deprecated AI schemes will still work even if a new decision function is added later on. However, the functions defined in the `AI` superclass simply make all decisions randomly, so the resulting scores when using this scheme are very, very, very bad.
+
+#### Getting Started Writing Your Own AI Scheme
+I have included a script in the root directory called `new_ai.py` that will generate a skeleton with all the necessary functions you'll need to develop. In order to get started, run the command `python3 new_ai.py <your_ai_name>`. This will create a file within the `axiom/ai_plugins` directory called <your_ai_name>.py with everything you'll need to get started.
+
+To learn more about how AI Schemes work, visit <AI Scheme Decision Function Design>
